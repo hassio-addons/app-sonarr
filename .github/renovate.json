@@ -41,7 +41,7 @@
       "matchStrings": [
         "ARG SONARR_VERSION=[\"']?(?<currentValue>.+?)[\"']?\\s+"
       ],
-      "datasourceTemplate": "github-tags",
+      "datasourceTemplate": "github-releases",
       "depNameTemplate": "Sonarr/Sonarr",
       "versioningTemplate": "loose",
       "extractVersionTemplate": "^v(?<version>.*)$"
